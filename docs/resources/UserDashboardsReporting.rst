@@ -1,4 +1,4 @@
-Ongoing Monitoring and Reporting
+User Dashboards and User Reporting
 =====
 
 They say that “what gets measured gets improved”. To this end it is
@@ -7,7 +7,7 @@ does not blame them but empowers them to optimise their DRI use to
 optimise for minimum carbon emissions.
 
 Reporting both to users and to system operators, as well as funding
-bodies and stakeholders is important.
+bodies and other stakeholders, is important.
 
  
 * User emails:
@@ -22,3 +22,6 @@ bodies and stakeholders is important.
       * E.g. using a single core of a many-core server
 
    * Ability for users to query their energy usage
+
+* report as energy usage and carbon footprint as user code cna effect energy while the carbon footprint is controlled by factors outside of their control
+
