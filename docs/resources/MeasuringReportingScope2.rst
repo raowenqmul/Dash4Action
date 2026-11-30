@@ -188,6 +188,14 @@ find out who in your Estates or Purchasing department can help instead.
 | UK Universities can leverage The Energy Consortium(TEC)’s frameworks
   agreements.
 
+Useful Reporting Metrics
+----
+
+There are a number of common reporting metrics used across the 
+data-centre industry. A good summary and discussion can be found in 
+the white paper compiled by Schneider Electric [9].
+
+
 Conclusions
 ----
 
@@ -236,3 +244,8 @@ https://www.gov.uk/government/collections/government-conversion-factors-for-comp
 [7] NESO Data Archive: https://www.neso.energy/data-portal
 
 [8] Wattnet: https://wattnet.eu/
+
+[9] “Guide to Environmental Sustainability Metrics for Data Centers”
+ Schneider Electric White Paper No 67 v2: 
+ https://www.se.com/ww/en/download/document/WP67_SPD_EN/
+
