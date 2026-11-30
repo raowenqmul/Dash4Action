@@ -8,6 +8,7 @@ Dash4Action Resources
    ScopeOneReductionElimination
    MeasuringReportingScope2
    MeasuringReportingScope3
+   UserDashboardsReporting
    CoolingSystemsHeatReuse
    OptimisingEquipmentLifetimesEmbeddedEmissions
    DataCentreDesign
