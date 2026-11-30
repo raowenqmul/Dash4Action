@@ -8,7 +8,6 @@ Dash4Action Resources
    ScopeOneReductionElimination
    MeasuringReportingScope2
    MeasuringReportingScope3
-   EnergySupply
    CoolingSystemsHeatReuse
    OptimisingEquipmentLifetimesEmbeddedEmissions
    DataCentreDesign
@@ -16,3 +15,6 @@ Dash4Action Resources
    ComputerSystemOperations
    OtherResources
 .. more filenames here!?!
+.. No longer needed:
+..   EnergySupply
+
