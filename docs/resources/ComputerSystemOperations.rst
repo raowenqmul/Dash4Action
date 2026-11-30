@@ -30,7 +30,7 @@ off when not required.  Slurm, and other batch schedulers, have
 functionality to enable this.
 
 The user management perspective
-========
+----
 
 From a user management perspective, there is much that can be done to compute
 responsibly.
