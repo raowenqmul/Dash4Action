@@ -25,3 +25,11 @@ bodies and other stakeholders, is important.
 
 * report as energy usage and carbon footprint as user code cna effect energy while the carbon footprint is controlled by factors outside of their control
 
+
+Reporting Metrics
+ -  your power and carbon effectiveness
+Power usage effectiveness (PUE) and Carbon usage effectiveness (CUE)
+ERF – energy reuse factor
+CFE - Carbon Free Energy Score (%age of 
+Refer to metric working group
+
