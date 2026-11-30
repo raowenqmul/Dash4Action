@@ -149,26 +149,33 @@ biodiversity. For example:
 Standards and Certification
 ---------------------------
 
-Data centres are often required to hold standards, certification and compliance, or voluntarily undertake this to improve standards, meet tender requirements and demonstrate trust and expertise to potential clients. Many organisations hold, for example, ISO standards such as 9001 for quality and 27001 for information security management.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Data centres are often required to hold standards, certification and compliance, or voluntarily undertake 
+this to improve standards, meet tender requirements and demonstrate trust and expertise to potential 
+clients. Many organisations hold, for example, ISO standards such as 9001 for quality and 27001 for 
+information security management.
 
-For environmental sustainability, ISO14001 considers environmental management and impact. GreenDISC is a lighter, open certification scheme providing a roadmap for facilities to tackle environmental impacts.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+For environmental sustainability, ISO14001 considers environmental management and impact. GreenDISC is a 
+lighter, open certification scheme providing a roadmap for facilities to tackle environmental impacts.
 
-ISO14001 is an international standard for environmental management. It offers a way for organisations to identify the impact of the organisation in areas such as electricity and water use and generation of emissions and/or waste. This helps organisations monitor regularity requirements and allows practical changes to be set.
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ISO14001 is an international standard for environmental management. It offers a way for organisations to 
+identify the impact of the organisation in areas such as electricity and water use and generation of 
+emissions and/or waste. This helps organisations monitor regularity requirements and allows practical 
+changes to be set.
 
 GreenDISC
 ~~~~~~~~~
 
-GreenDISC is an open certification designed to provide a roadmap for organisations to tackle environmental issues. Certification can be carried out by research groups, central teams and by research computing infrastructure teams. For data centres, particularly facilities that are research facilities such as those within digital research, research computing certification is the right certification.
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+GreenDISC is an open certification designed to provide a roadmap for organisations to tackle environmental 
+issues. Certification can be carried out by research groups, central teams and by research computing 
+infrastructure teams. For data centres, particularly facilities that are research facilities such as those 
+within digital research, research computing certification is the right certification.
 
-GreenDISC provides a community driven framework that is open access. It is an iterative process, with organisations progressing from Bronze, through Silver to Gold accreditation.
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+GreenDISC provides a community driven framework that is open access. It is an iterative process, with 
+organisations progressing from Bronze, through Silver to Gold accreditation.
 
-GreenDISC criteria range from creating a repository of sustainable computing, to adding sustainability information to induction processes, through cataloguing compute resources and centrally installed software packages.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+GreenDISC criteria range from creating a repository of sustainable computing, to adding sustainability 
+information to induction processes, through cataloguing compute resources and centrally installed software 
+packages.
 
 Infrastructure Design
 ---------------------
@@ -211,6 +218,7 @@ impacts and opportunities early in the design phase, enabling
 sustainable measures to be integrated from the outset.
 
 References
+----
 
 [1] Nationally significant infrastructure projects: biodiversity gain
 statement for data centres, 2026,
