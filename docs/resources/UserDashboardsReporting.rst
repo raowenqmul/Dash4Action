@@ -115,7 +115,6 @@ Several facilities have found that user engagement increases significantly when
 reporting is available on demand rather than only through periodic reports.
 
 
-
 Examples of sustainability reporting systems for research computing include the 
 Green Algorithms Dashboard [1] and CodeCarbon [2], which provide users and 
 operators with visibility of energy consumption and associated carbon emissions. 
@@ -123,6 +122,10 @@ Recent community initiatives such as NetDRIVE have also identified usage metrics
 emissions tracking and impact dashboards as important components of sustainable 
 Digital Research Infrastructure and in due course will report on that.
 
+It should also be noted that some job managers such as slurm can be configured to record 
+job energy usage in their accouting databases. This allows users to query the job 
+energy usage along side other job statistics using teh slurm tools they are already 
+familiar with.
 
 
 Reporting to Principal Investigators
