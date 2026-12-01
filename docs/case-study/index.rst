@@ -1,4 +1,4 @@
-Dash4Action case studies
+Dash4Action Case Studies
 ========
 
 .. toctree::
