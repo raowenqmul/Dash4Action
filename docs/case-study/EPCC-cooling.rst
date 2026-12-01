@@ -1,4 +1,4 @@
-Optimising the hybrid cooling system at the Advanced Computing Facility 
+EPCC Optimising the hybrid cooling system at the ACF
 ========================================================================
 
 Authors
@@ -10,7 +10,7 @@ Adrian Jackson, EPCC, The University of Edinburgh
 Abstract
 --------
 
-The Advanced Computing Facility at EPCC operates a hybrid cooling
+The Advanced Computing Facility (ACF) at EPCC operates a hybrid cooling
 system, cooling machines such as and the National Compute Resource
 Cirrus [1] and previously the UK’s National Supercomputing service
 ARCHER2 [2]. During summer 2026, while ARCHER2 was operational, the
