@@ -2,7 +2,7 @@ Dash4Action Templates
 ========
 
 
-TEST Downloads
+Downloads
 ----
 
 .. * :download:`Workshop Slides <files/workshop-slides.pdf>`
